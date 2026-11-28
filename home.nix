@@ -83,6 +83,8 @@ in
       starship
       ripgrep
       fzf
+      udiskie
+      udisks
   ];
 # Iterate over xdg configs and map them accordingly
     xdg.configFile = builtins.mapAttrs (name: subpath: {
@@ -101,5 +103,11 @@ in
     };
     home.sessionVariables = {
       ZDOTDIR = "$HOME/.config/zsh";
+    };
+    #usbs
+    services.udiskie = {
+      enable = true;
+      automount = true;
+      notify = true;
     };
 }

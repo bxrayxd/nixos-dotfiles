@@ -152,6 +152,8 @@
     fsType = "ntfs3";
     options = [ "nofail" ];
   };
+  #for usbs
+  services.udisks2.enable = true;
   #fileSystems."/mnt/windows" = {
   #  device = "/dev/disk/by-uuid/9832D9EE32D9D17C";
   #  fsType = "ntfs3";
