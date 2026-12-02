@@ -7,6 +7,22 @@
     ../../modules/nixos/virtualisation.nix
   ];
 
+  # ---- Suspend fixes for this board ----
+  # Realtek RTL8821CE Wi-Fi (rtw88 driver) has a known hard-freeze bug caused
+  # by PCIe ASPM / deep power-save, which can hang the whole machine on
+  # suspend/resume. Turning both off costs a little power, irrelevant on a desktop.
+  # https://lkml.iu.edu/2603.1/02883.html
+  boot.extraModprobeConfig = ''
+    options rtw88_pci disable_aspm=y
+    options rtw88_core disable_lps_deep=y
+  '';
+
+  # If deep sleep (S3) still never wakes up after this rebuild, uncomment to
+  # use s2idle instead: lighter sleep, more power draw, but far more reliable
+  # on modern boards. Test first without rebuilding:
+  #   echo s2idle | sudo tee /sys/power/mem_sleep && systemctl suspend
+  # boot.kernelParams = [ "mem_sleep_default=s2idle" ];
+
   # Extra drives
   fileSystems."/mnt/arch" = {
     device = "/dev/disk/by-uuid/dec86d84-97ab-49cc-ba5b-020da14c4478";
