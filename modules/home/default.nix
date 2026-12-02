@@ -9,6 +9,7 @@
     ./dotfiles.nix
     ./hyprland.nix
     ./services.nix
+    ./keyring.nix
     ./claude-code.nix
   ];
 

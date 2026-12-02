@@ -9,6 +9,9 @@
  hl.on("hyprland.start", function ()
    hl.exec_cmd("noctalia")
    hl.exec_cmd("sleep 1 && noctalia msg session lock")
+   -- After you unlock: open the Default keyring and restart noctalia so the
+   -- clipboard history and app logins (Zed, Brave) work. See modules/home/keyring.nix
+   hl.exec_cmd("keyring-unlock-sync")
  end)
 
 
