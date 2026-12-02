@@ -1,0 +1,5 @@
+# Generated per machine by home-manager (see modules/home/dotfiles.nix)
+config/hypr/host.lua
+
+result
+__pycache__/

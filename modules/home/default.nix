@@ -1,0 +1,17 @@
+# Home-manager config shared by every machine.
+# Per-machine additions go in hosts/<hostname>/home.nix.
+{ username, ... }:
+{
+  imports = [
+    ./packages.nix
+    ./git.nix
+    ./shell.nix
+    ./dotfiles.nix
+    ./hyprland.nix
+    ./services.nix
+    ./claude-code.nix
+  ];
+
+  home.username = username;
+  home.homeDirectory = "/home/${username}";
+}

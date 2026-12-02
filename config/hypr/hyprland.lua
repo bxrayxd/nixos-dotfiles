@@ -18,6 +18,9 @@
 
 
 require("general")
+-- Per-machine settings (monitors, GPU quirks). host.lua is a symlink to
+-- hosts/<hostname>.lua, created by home-manager (modules/home/dotfiles.nix).
+require("host")
 require("env")
 require("keyBindings")
 require("workSpaces")
