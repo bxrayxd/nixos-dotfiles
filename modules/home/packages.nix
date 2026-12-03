@@ -20,6 +20,7 @@ in
     stremio-linux-shell
     vlc
     imv
+    playerctl
     libreoffice-qt-fresh
     gimp
     qemu
