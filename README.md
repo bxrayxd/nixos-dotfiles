@@ -12,7 +12,7 @@ hosts/
   laptop/                 # laptop: battery, bluetooth, lid, backlight
 modules/
   nixos/                  # system modules
-    default.nix           #   shared by all hosts (core, user, desktop)
+    default.nix           #   shared by all hosts (core, user, graphical session)
     nvidia.nix            #   optional — import from a host
     laptop.nix            #   optional
     virtualisation.nix    #   optional

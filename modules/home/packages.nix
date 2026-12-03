@@ -17,7 +17,6 @@ in
     pear-desktop
     obs-studio
     docker
-    localsend
     stremio-linux-shell
     vlc
     libreoffice-qt-fresh

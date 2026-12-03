@@ -6,6 +6,6 @@
   imports = [
     ./core.nix
     ./user.nix
-    ./desktop.nix
+    ./graphical.nix
   ];
 }
