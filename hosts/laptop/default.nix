@@ -11,5 +11,5 @@
   ];
 
   # Set this to the NixOS release you install the laptop with, then never change it.
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }
