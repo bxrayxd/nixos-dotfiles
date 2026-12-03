@@ -142,7 +142,7 @@ hl.config({
         kb_layout  = "us,ara",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "grp:alt_shift_toggle",
+        kb_options = "grp:alt_shift_toggle,caps:escape",
         kb_rules   = "",
 
         --repeat_rate = 35;
@@ -152,7 +152,7 @@ hl.config({
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
         touchpad = {
-            natural_scroll = false,
+            natural_scroll = true,
         },
     },
 })

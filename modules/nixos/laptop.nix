@@ -22,6 +22,15 @@
     HandleLidSwitchDocked = "ignore";
   };
 
+  # MacBook BCM4331 Wi-Fi: the b43 driver loads but needs Broadcom's firmware
+  networking.enableB43Firmware = true;
+
+  # MacBook BCM57765 SD card reader times out ("Timeout waiting for hardware
+  # cmd interrupt") unless 1.8V signalling is disabled (SDHCI_QUIRK2_NO_1_8_V)
+  boot.extraModprobeConfig = ''
+    options sdhci debug_quirks2=4
+  '';
+
   # The XF86MonBrightness keybinds in hypr/keyBindings.lua use brightnessctl
   environment.systemPackages = [ pkgs.brightnessctl ];
 }

@@ -20,3 +20,10 @@ hl.monitor({
     position = "auto",
     scale    = "auto",
 })
+
+-- The panel is driven by nouveau (GT 650M); hardware cursors disappear on it
+hl.config({
+    cursor = {
+        no_hardware_cursors = true,
+    }
+})

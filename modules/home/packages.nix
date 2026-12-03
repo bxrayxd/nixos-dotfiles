@@ -19,6 +19,7 @@ in
     docker
     stremio-linux-shell
     vlc
+    imv
     libreoffice-qt-fresh
     gimp
     qemu

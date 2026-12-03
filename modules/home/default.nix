@@ -11,6 +11,7 @@
     ./services.nix
     ./keyring.nix
     ./claude-code.nix
+    ./default-apps.nix
   ];
 
   home.username = username;
